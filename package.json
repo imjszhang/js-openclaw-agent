@@ -1,0 +1,21 @@
+{
+  "name": "js-openclaw-agent",
+  "version": "0.1.0",
+  "description": "OpenClaw Gateway WebSocket client for calling agents from Node.js.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "main": "./src/index.mjs",
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT"
+}
